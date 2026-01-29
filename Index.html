@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn2Type</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== MENU ===== -->
+  <div id="menu">
+    <h1>Learn2Type</h1>
+
+    <button onclick="startMode('race')">🏁 Racer Mode</button>
+    <button onclick="startMode('practice')">✍️ Practice Mode</button>
+    <button onclick="startMode('words')">🔁 Repeating Words</button>
+    <button onclick="startMode('numbers')">🔢 Repeating Numbers</button>
+  </div>
+
+  <!-- ===== TYPING SCREEN ===== -->
+  <div id="typingScreen">
+    <div id="countdown"></div>
+
+    <div id="textToType"></div>
+
+    <input id="typingInput" type="text" placeholder="Start typing..." autocomplete="off">
+    <div id="stats"></div>
+
+    <div class="menu-buttons">
+      <button onclick="resetText()">Reset</button>
+      <button onclick="backToMenu()">Back to Menu</button>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>
+      CEO of the Website: <strong>Rian</strong><br>
+      Helper: <strong>ChatGPT</strong><br>
+      Created: <strong>28 January 2026</strong><br><br>
+      THANKS FOR USING THIS WEBSITE<br>
+      <strong>WE WILL ACHIEVE THIS TOGETHER</strong>
+    </p>
+  </footer>
+
+  <!-- JS MUST BE LAST -->
+  <script src="script.js"></script>
+</body>
+</html>
